@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ category.name }} | Curtain World</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<section class="section">
+    <h2>{{ category.name }}</h2>
+
+    <div class="grid">
+        {% for product in products %}
+            <a href="{% url 'product_detail' product.id %}" class="card">
+
+                {% if product.image %}
+                    <img src="{{ product.image.url }}" alt="{{ product.name }}">
+                {% else %}
+                    <img src="{% static 'images/no-image.png' %}" alt="No image">
+                {% endif %}
+
+                <h3>{{ product.name }}</h3>
+                <p>₹{{ product.price }}</p>
+
+            </a>
+        {% empty %}
+            <p>No products found in this category.</p>
+        {% endfor %}
+    </div>
+</section>
+
+</body>
+</html>

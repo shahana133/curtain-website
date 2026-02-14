@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ product.name }} | Curtain World</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+      
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+<!-- PRODUCT DETAIL -->
+<section class="section">
+    <div class="product-detail">
+
+        <div class="product-image">
+            {% if product.image %}
+                <img src="{{ product.image.url }}" alt="{{ product.name }}">
+            {% else %}
+                <img src="{% static 'images/no-image.png' %}" alt="No image">
+            {% endif %}
+        </div>
+
+        <div class="product-info">
+            <h1>{{ product.name }}</h1>
+            <p class="price">₹{{ product.price }}</p>
+
+            {% if product.description %}
+                <p class="description">{{ product.description }}</p>
+            {% endif %}
+
+             <a href="https://wa.me/919526135102?text=Hello%20I%20want%20to%20know%20about%20curtains"
+                    class="whatsapp-float"
+                    target="_blank"
+                    aria-label="Chat on WhatsApp">
+                        <i class="fa fa-whatsapp"></i>
+             </a>
+
+    </div>
+</section>
+
+</body>
+</html>

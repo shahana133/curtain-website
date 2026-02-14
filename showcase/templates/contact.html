@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section id="contact" class="contact-section">
+
+    <div class="contact-container">
+
+        <!-- OWNER PROFILE -->
+        <div class="owner-card">
+            <img src="{% static 'images/owner.jpg' %}" alt="Muhammad Iqbal">
+            <h2>Muhammad Iqbal</h2>
+            <p class="owner-title">Founder & Owner</p>
+            <p class="brand-name">Curtain World</p>
+        </div>
+
+        <!-- CONTACT CARD -->
+        <div class="contact-card">
+            <h1>Contact Us</h1>
+
+            <p>📞 <strong>Call:</strong> <a href="tel:+919526135102">+91 95261 35102</a></p>
+            <p>☎️ <strong>Alternate:</strong> <a href="tel:+919526135101">+91 95261 35101</a></p>
+
+            <p>💬 <strong>WhatsApp:</strong>
+                <a href="https://wa.me/919526135102" target="_blank">Chat on WhatsApp</a>
+            </p>
+
+            <p>✉️ <strong>Email:</strong>
+                <a href="mailto:cwpattikkara@gmail.com">cwpattikkara@gmail.com</a>
+            </p>
+
+            <p>📍 <strong>Location:</strong></p>
+
+            <iframe
+                src="https://www.google.com/maps?q=https://maps.app.goo.gl/ayf9iUyjQR51CQSc9&output=embed"
+                width="100%"
+                height="280"
+                style="border:0; border-radius:12px;"
+                loading="lazy">
+            </iframe>
+        </div>
+
+    </div>
+
+</section>
+
+<a href="https://wa.me/919526135102" class="whatsapp-float" target="_blank">💬</a>
+
+{% endblock %}

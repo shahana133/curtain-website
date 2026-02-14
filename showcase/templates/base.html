@@ -1,0 +1,75 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Curtain World | Since 1986{% endblock %}</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+     
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- TOP INFO BAR -->
+<div class="top-bar">
+    Premium Curtains & Blinds | Since 1986
+</div>
+{% load static %}
+
+<header class="luxury-navbar">
+    <div class="navbar-container">
+
+        <!-- LOGO -->
+        <div class="logo-area">
+            <img src="{% static 'images/logo.png' %}" alt="Curtain World Logo">
+            <div class="brand-text">
+                <h1>CURTAIN WORLD</h1>
+                <span>Since 1986</span>
+            </div>
+        </div>
+
+        <!-- NAV LINKS -->
+        <nav class="nav-links">
+            <a href="#contact" class="contact-corner">Profile</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- MAIN CONTENT -->
+<main>
+    {% block content %}
+    <!-- Add your page-specific content here -->
+    {% endblock %}
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© Curtain World | Since 1986</p>
+</footer>
+
+<!-- WHATSAPP FLOAT BUTTON -->
+<!-- <a href="https://wa.me/919526135101" class="whatsapp" target="_blank">
+    💬
+</a> -->
+<!-- WHATSAPP FLOAT BUTTON -->
+<a href="https://wa.me/919526135102?text=Hello%20I%20want%20to%20know%20about%20curtains"
+   class="whatsapp-float"
+   target="_blank"
+   aria-label="Chat on WhatsApp">
+    <i class="fa fa-whatsapp"></i>
+</a>
+
+
+</body>
+</html>
